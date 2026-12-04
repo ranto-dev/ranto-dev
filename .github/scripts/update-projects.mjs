@@ -34,16 +34,16 @@ if (repos.length === 0) {
 
 const escape = (s) => s.replace(/[<>|]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "|": "&#124;" })[c]);
 const date = (iso) =>
-  new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  new Date(iso).toLocaleDateString("en-US", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const block = repos
   .map((r) => {
-    const desc = r.description ? escape(r.description.trim()) : "<i>Description à venir.</i>";
+    const desc = r.description ? escape(r.description.trim()) : "<i>Description coming soon.</i>";
     const meta = [
       r.language && `\`${r.language}\``,
-      `mis à jour le ${date(r.pushed_at)}`,
+      `updated ${date(r.pushed_at)}`,
       r.stargazers_count > 0 && `${r.stargazers_count} ★`,
     ].filter(Boolean).join(" · ");
-    const links = [`[Code](${r.html_url})`, r.homepage && `[Démo](${r.homepage})`].filter(Boolean).join(" · ");
+    const links = [`[Code](${r.html_url})`, r.homepage && `[Demo](${r.homepage})`].filter(Boolean).join(" · ");
     return [
       `**[${r.name}](${r.html_url})** — ${meta}`,
       "",
