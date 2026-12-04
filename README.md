@@ -45,7 +45,7 @@ Right now, I'm going deeper into **Rust** for system tools and services where pe
 
 ## 🛠️ Stack
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nodejs,rust,java,postgresql,mongodb,docker,aws,githubactions,linux,git&perline=8" />
+<img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,react,nodejs,rust,java,postgresql,mongodb,docker,aws,githubactions,linux,git" />
 
 ## 📊 Stats
 
