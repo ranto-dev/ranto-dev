@@ -28,17 +28,17 @@ Right now, I'm going deeper into **Rust** for system tools and services where pe
 
 **[FlowOps](https://github.com/ranto-dev/FlowOps)** — `TypeScript` · updated Nov 11, 2026 · 1 ★
 
-> An SaaS application<br>
+> SaaS platform to design CI/CD pipelines visually: generates GitHub Actions workflow YAML and predicts pipeline outcomes with an MLOps model. React + FastAPI.<br>
 > [Code](https://github.com/ranto-dev/FlowOps)
 
 **[Fluxy](https://github.com/ranto-dev/Fluxy)** — `TypeScript` · updated Nov 4, 2026 · 1 ★
 
-> An elegant SVG blob generator and design canvas built with React, TypeScript, and Framer Motion. Layer art, blend colors, and export high-quality PNGs with desktop-level control<br>
+> Elegant SVG blob generator and design canvas: layer shapes, blend colors and export high-quality PNGs. React, TypeScript, Framer Motion.<br>
 > [Code](https://github.com/ranto-dev/Fluxy)
 
 **[kilalao](https://github.com/ranto-dev/kilalao)** — `TypeScript` · updated Aug 23, 2026 · 4 ★
 
-> L'aventure interactive dédiée à la découverte de la richesse culturelle, historique et naturelle de la Grande Île<br>
+> Interactive quiz game exploring the history, culture and nature of Madagascar, with timed questions and smooth animations. React, TypeScript, Framer Motion.<br>
 > [Code](https://github.com/ranto-dev/kilalao) · [Demo](https://kilalao-quiz.vercel.app/)
 
 <!-- PROJECTS:END -->
