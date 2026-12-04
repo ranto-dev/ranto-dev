@@ -35,19 +35,18 @@ if (repos.length === 0) {
 const escape = (s) => s.replace(/[<>|]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "|": "&#124;" })[c]);
 const date = (iso) =>
   new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
-const markers = ["🟢", "🔵", "⚪"];
-
 const block = repos
-  .map((r, i) => {
+  .map((r) => {
     const desc = r.description ? escape(r.description.trim()) : "<i>Description à venir.</i>";
     const meta = [
       r.language && `\`${r.language}\``,
-      `🕒 ${date(r.pushed_at)}`,
-      r.stargazers_count > 0 && `⭐ ${r.stargazers_count}`,
+      `mis à jour le ${date(r.pushed_at)}`,
+      r.stargazers_count > 0 && `${r.stargazers_count} ★`,
     ].filter(Boolean).join(" · ");
     const links = [`[Code](${r.html_url})`, r.homepage && `[Démo](${r.homepage})`].filter(Boolean).join(" · ");
     return [
-      `${markers[i] ?? "⚪"} **[${r.name}](${r.html_url})** — ${meta}`,
+      `**[${r.name}](${r.html_url})** — ${meta}`,
+      "",
       `> ${desc}<br>`,
       `> ${links}`,
     ].join("\n");
@@ -62,7 +61,7 @@ if (start === -1 || end === -1 || end < start) {
   process.exit(1);
 }
 
-const next = `${readme.slice(0, start + START.length)}\n${block}\n${readme.slice(end)}`;
+const next = `${readme.slice(0, start + START.length)}\n\n${block}\n\n${readme.slice(end)}`;
 if (next === readme) {
   console.log("README déjà à jour.");
 } else {
